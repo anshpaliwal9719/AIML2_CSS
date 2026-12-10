@@ -1,0 +1,29 @@
+
+
+
+.outer{
+    box-sizing : border-box;
+    height: 200px;
+    width : 300px;
+    padding : 10px;
+    margin: 5px;
+    border : 2px solid black;
+
+} 
+
+div{
+    height: 150px;
+    width: 700px;
+    padding: 10px;
+    margin :auto;
+    border: ipx solid black;
+}
+
+h3{
+    color: purple;
+    text-align: center;
+}
+
+p{
+    color: red;
+}
