@@ -1,0 +1,22 @@
+body {
+    background-color: white;
+}
+
+.box {
+    border: 2px solid black;
+    padding: 20px;
+    margin: 30px;
+    background-color:pink;
+    height: 250px;
+}
+
+h2 {
+    text-align: center;
+}
+
+img {
+    float: left;
+    width: 200px;
+    height: 150px;
+    margin: 10px;
+}
